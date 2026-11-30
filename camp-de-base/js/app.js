@@ -1153,8 +1153,9 @@ function genInput(c) {
   };
 }
 
-/* La conversation Claude « Rédaction pour Entre 2 sentiers » : toutes les demandes y vont */
-const REDAC_URL = "https://claude.ai/chat/5d9e3183-8013-4c37-86b2-ee7c811f78b2";
+/* Où s'ouvre Claude pour rédiger : une nouvelle conversation (la demande copiée contient tout le contexte).
+   Pour tout envoyer dans une même conversation, remplacer par son adresse claude.ai/chat/… */
+const REDAC_URL = "https://claude.ai/new";
 const REDAC_TARGET = "e2s-redaction";
 
 /* Copie immédiate (synchrone) : elle doit être finie avant d'ouvrir l'onglet Claude,
